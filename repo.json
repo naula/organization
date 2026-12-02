@@ -10,12 +10,16 @@
   ],
   "org": {
     "name": "naula",
-    "adoption": "required",
     "accounts": [
       {
         "provider": "github",
         "account": "naula"
       }
+    ],
+    "adoption": "required",
+    "visibility": "public",
+    "resources": [
+      "workflows"
     ]
   }
 }
