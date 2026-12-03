@@ -1,13 +1,6 @@
 {
   "format": 2,
   "name": "organization",
-  "importName": "organization",
-  "homes": [
-    {
-      "provider": "github",
-      "account": "naula"
-    }
-  ],
   "org": {
     "name": "naula",
     "accounts": [
